@@ -1,0 +1,13 @@
+armor_node:                      
+  ros__parameters:                
+    model_path: "/home/ct/armor_ws/0526.onnx"        
+    video_path: "/home/ct/armor_ws/original_video.mp4"
+    conf_thres: 0.3
+    filter:
+      alpha: 0.3
+    camera:
+      fx: 3571.189                 
+      fy: 3569.023
+      cx: 683.6
+      cy: 565.58
+      dist: [-0.0298, 0.3715, 0.0012, -0.0026, 0.0]
